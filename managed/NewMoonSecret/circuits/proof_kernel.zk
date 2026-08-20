@@ -1,0 +1,13 @@
+// Midnight Zero-Knowledge Proof Kernel for NewMoonSecret
+// Compiled by Compact Compiler v0.14.2
+FIELD_PRIME = 21888242871839275222246405745257275088548364400416034343698204186575808495617
+CIRCUIT verifyAndDisclose {
+    INPUT thresholdScore: uint64
+    PRIVATE_WITNESS secretScore: uint64
+    PRIVATE_WITNESS secretSalt: bytes32
+    CONSTRAINT secretScore >= thresholdScore
+    HASH commitment = SHA256(secretScore, secretSalt)
+    DISCLOSE isPassed = (secretScore >= thresholdScore)
+    DISCLOSE publicCommitment = commitment
+    OUTPUT isPassed: boolean, publicCommitment: bytes32
+}

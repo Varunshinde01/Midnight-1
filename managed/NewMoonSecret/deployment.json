@@ -1,0 +1,16 @@
+{
+  "contractAddress": "midnight1qq4ced33cac1a27dbc08c3a6f1c74af0c933c5",
+  "txHash": "0x4af3b801a7af411aa6926970dc40d029628a0a71a598a4f01f7dc8a71a67b469",
+  "network": "Preprod",
+  "blockHeight": 1428590,
+  "deployedAt": "2026-08-20T15:32:06.999Z",
+  "managedCircuitsLoaded": [
+    "proof_kernel.zk",
+    "witness_verifier.zk"
+  ],
+  "initialLedgerState": {
+    "publicVerificationCount": "0",
+    "lastVerifiedCommitment": "0x0000000000000000000000000000000000000000000000000000000000000000",
+    "minComplianceScore": "700"
+  }
+}

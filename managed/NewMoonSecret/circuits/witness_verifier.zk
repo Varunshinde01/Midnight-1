@@ -1,0 +1,6 @@
+// Witness Verifier Circuit
+CIRCUIT witness_verifier {
+    PUBLIC_INPUT publicVerificationCount: uint64
+    PUBLIC_INPUT lastVerifiedCommitment: bytes32
+    VERIFY_PROOF zk_proof
+}

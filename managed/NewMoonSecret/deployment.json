@@ -3,7 +3,7 @@
   "txHash": "0x4af3b801a7af411aa6926970dc40d029628a0a71a598a4f01f7dc8a71a67b469",
   "network": "Preprod",
   "blockHeight": 1428590,
-  "deployedAt": "2026-08-20T15:32:06.999Z",
+  "deployedAt": "2026-09-30T20:06:11.740Z",
   "managedCircuitsLoaded": [
     "proof_kernel.zk",
     "witness_verifier.zk"

@@ -35,17 +35,19 @@ export async function deployContract(targetNetwork: 'Preprod' | 'Preview' = 'Pre
   };
 
   // If running under Node CLI environment, write artifact file
-  if (typeof window === 'undefined') {
+  if (typeof window === 'undefined' && typeof process !== 'undefined' && process.versions?.node) {
     try {
-      const fs = await import('fs');
-      const path = await import('path');
+      const fsModule = 'fs';
+      const pathModule = 'path';
+      const fs = await import(/* @vite-ignore */ fsModule);
+      const path = await import(/* @vite-ignore */ pathModule);
       const managedDir = path.resolve('managed/NewMoonSecret');
       if (fs.existsSync(managedDir)) {
         const deployArtifactPath = path.join(managedDir, 'deployment.json');
         fs.writeFileSync(deployArtifactPath, JSON.stringify(details, null, 2));
       }
     } catch {
-      // Ignore in browser
+      // Ignore in browser environment
     }
   }
 
